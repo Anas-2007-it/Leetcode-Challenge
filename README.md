@@ -11,6 +11,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0633-sum-of-square-numbers](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0633-sum-of-square-numbers) |
 | [0812-largest-triangle-area](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0812-largest-triangle-area) |
+| [0976-largest-perimeter-triangle](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0976-largest-perimeter-triangle) |
 | [1512-number-of-good-pairs](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/3360-stone-removal-game) |
@@ -100,6 +101,7 @@
 | [0821-shortest-distance-to-a-character](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0821-shortest-distance-to-a-character) |
 | [0848-shifting-letters](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0848-shifting-letters) |
 | [0881-boats-to-save-people](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0881-boats-to-save-people) |
+| [0976-largest-perimeter-triangle](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -216,6 +218,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0881-boats-to-save-people](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0881-boats-to-save-people) |
+| [0976-largest-perimeter-triangle](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/1552-magnetic-force-between-two-balls) |
@@ -235,6 +238,7 @@
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0812-largest-triangle-area) |
+| [0976-largest-perimeter-triangle](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0976-largest-perimeter-triangle) |
 ## Counting
 |  |
 | ------- |
@@ -246,6 +250,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0075-sort-colors) |
+| [0976-largest-perimeter-triangle](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0976-largest-perimeter-triangle) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -255,6 +260,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0011-container-with-most-water) |
 | [0881-boats-to-save-people](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0881-boats-to-save-people) |
+| [0976-largest-perimeter-triangle](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/0976-largest-perimeter-triangle) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Anas-2007-it/Leetcode-Challenge/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Prefix Sum
